@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Interactive Thinking AI Chatbot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;background:#f0f2f5;}
+.container{max-width:600px;margin:50px auto;padding:20px;background:#fff;border-radius:10px;box-shadow:0 6px 12px rgba(0,0,0,0.1);}
+#chat{height:350px;overflow:auto;border:1px solid #ccc;padding:10px;margin-bottom:10px;border-radius:8px;background:#fafafa;}
+.msg{margin:6px 0;}
+.bubble{display:inline-block;padding:10px 14px;border-radius:12px;max-width:70%;}
+.user{float:right;background:#d1e7ff;}
+.bot{float:left;background:#eef2f7;}
+form{display:flex;gap:6px;}
+input[type=text]{flex:1;padding:10px;border-radius:6px;border:1px solid #ccc;}
+button{padding:10px 14px;border:none;background:#2b7cff;color:#fff;border-radius:6px;cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Interactive Thinking AI Chatbot</h2>
+<div id="chat"></div>
+<form id="chatForm">
+<input type="text" id="message" placeholder="Type your message" required>
+<button type="submit">Send</button>
+</form>
+<form id="trainForm" style="margin-top:10px;">
+<input type="text" id="trainMsg" placeholder="Message to train" required>
+<input type="text" id="trainLabel" placeholder="Label/category" required>
+<button type="submit">Train AI</button>
+</form>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

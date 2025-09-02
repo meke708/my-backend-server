@@ -1,0 +1,57 @@
+{
+  "greeting": [
+    "Hi! How can I help you today?",
+    "Hello there! How’s it going?",
+    "Hey! What can I do for you?"
+  ],
+  "website_request": [
+    "We can build your website. Tell me your requirements.",
+    "Sure! What type of website do you want?",
+    "I'd be happy to help you set up a website. Can you describe it?"
+  ],
+  "pricing": [
+    "Pricing depends on features. What's your budget?",
+    "I can give a quote if you know your requirements.",
+    "Our packages vary, can you tell me the website type?"
+  ],
+  "thanks": [
+    "You're welcome!",
+    "Happy to help!",
+    "No problem! Glad I could assist."
+  ],
+  "goodbye": [
+    "Goodbye! Have a great day!",
+    "See you later!",
+    "Take care!"
+  ],
+  "support": [
+        "Our support team is available 24/7. How can we assist?",
+        "Please describe the issue and we’ll help you.",
+        "I can guide you or connect you with our support staff."
+    ],
+    "features": [
+        "We offer responsive design, SEO optimization, and e-commerce integration.",
+        "Our websites include mobile-friendly layouts and fast loading times.",
+        "You can customize features like forms, galleries, and blogs."
+    ],
+    "feedback": [
+        "We’d love to hear your feedback!",
+        "Please share your thoughts on our service.",
+        "Your suggestions help us improve."
+    ],
+    "appointment": [
+        "We can schedule a consultation for your project.",
+        "When would you like to discuss your website requirements?",
+        "I can help you book a time with our team."
+    ],
+    "portfolio": [
+        "You can view our past projects on our portfolio page.",
+        "Here are some examples of websites we built recently.",
+        "Our portfolio showcases responsive and modern designs."
+    ],
+    "human": [
+        "Am sorry for my insufficient information please contact the agents.",
+        "Do you need the contact details here we go +264 81 642 3358",
+        "Sure contact this emails mekenicehaiduwa@gmail.com or iitulapaulinus@gmail.com."
+    ]
+}
